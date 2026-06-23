@@ -1,0 +1,1 @@
+Estou criando um projeto de site de eventos, que consiste em ser bem parecido mesmo com outras plataformas (exemplos: Sympla e ticket360). Mas usando somente html, css e javascript. Projeto feito totalmente para praticar.
